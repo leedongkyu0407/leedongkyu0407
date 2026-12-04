@@ -38,4 +38,6 @@
 - **삼성 청년 SW 아카데미(SSAFY) 12기** : 2024. 07. 02 ~ 2025. 06. 30
 - 동대문 도매 매장 운영 : 2022. 03 ~ 2024.06
   <br><br>
+
+  <a href="https://www.solve-nyang.com"><img src="https://api.solve-nyang.com/compose/use02012" width="600" height="300"/></a>
 </div>
